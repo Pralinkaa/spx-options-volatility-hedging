@@ -1,0 +1,5 @@
+model,domain,tested_slices,violating_slices,violating_slices_pct,passing_slices_pct,minimum_g
+Raw SVI,Calibration range,4732,38,0.8030431107354183,99.19695688926458,-0.12686222744854425
+Constrained SSVI,Calibration range,4732,0,0.0,100.0,0.27736510576569784
+Raw SVI,Extended range,4732,1350,28.52916314454776,71.47083685545223,-4.820649755079856
+Constrained SSVI,Extended range,4732,0,0.0,100.0,0.2534753349799678

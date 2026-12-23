@@ -1,0 +1,14 @@
+research_metric,value
+Original option-chain records,2091610
+Individual call and put quotes,4183220
+Primary filtered option quotes,2420648
+Successfully estimated forward groups,8259
+Reconstructed implied volatilities,1120687
+Daily empirical volatility surfaces,246
+Calibrated raw SVI smiles,4732
+Calibrated daily SSVI surfaces,246
+Held-out pricing observations,117301
+Out-of-time pricing observations,544041
+Q4 out-of-time observations,138711
+Dynamic hedging paths,482
+Dynamic hedging simulations,11568
